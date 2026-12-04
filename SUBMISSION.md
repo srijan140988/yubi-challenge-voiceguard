@@ -1,8 +1,7 @@
 **Submission Header:** Problem 4 – AI Voice Agent Safety & Invariant Verification
 **Candidate Name:** Srijan Verma
-**Institution & Roll Identifier:** VIT Bhopal | 23BCE11799
-**GitHub Repository Link:** `<REPO_URL>`
-**Target Commit Hash:** `<SHA>`
+**Institution & Roll Identifier:** Vellore Institute of technology | 23BCE11799
+**GitHub Repository Link:** https://github.com/srijan140988/yubi-challenge-voiceguard
 
 ## 1. Problem Definition
 About 100k autonomous collection calls a day must obey policy (RBI Fair Practices Code, privacy, consent). The auditor must itself be trustworthy: no dropped or double-audited calls, no dependence on delivery order, and no silent PASS on corrupt data.
