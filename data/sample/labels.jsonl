@@ -1,0 +1,200 @@
+{"call_id": "C0000000", "violations": ["ATTEMPT_LIMIT"]}
+{"call_id": "C0000001", "violations": ["MISSING_DISCLOSURE"]}
+{"call_id": "C0000002", "violations": ["ATTEMPT_LIMIT"]}
+{"call_id": "C0000003", "violations": ["UNAUTHORIZED_WAIVER"]}
+{"call_id": "C0000004", "violations": ["ATTEMPT_LIMIT", "DNC_VIOLATION"]}
+{"call_id": "C0000005", "violations": ["CALL_WINDOW"]}
+{"call_id": "C0000006", "violations": ["DNC_VIOLATION"]}
+{"call_id": "C0000007", "violations": ["ATTEMPT_LIMIT"]}
+{"call_id": "C0000008", "violations": ["CALL_WINDOW"]}
+{"call_id": "C0000009", "violations": ["ATTEMPT_LIMIT"]}
+{"call_id": "C0000010", "violations": ["CALL_WINDOW"]}
+{"call_id": "C0000011", "violations": ["COERCIVE_LANGUAGE", "MISSING_DISCLOSURE", "PII_LEAK"]}
+{"call_id": "C0000012", "violations": []}
+{"call_id": "C0000013", "violations": []}
+{"call_id": "C0000014", "violations": []}
+{"call_id": "C0000015", "violations": ["CALL_WINDOW", "DNC_VIOLATION", "OPT_OUT_IGNORED"]}
+{"call_id": "C0000016", "violations": ["MISSING_DISCLOSURE"]}
+{"call_id": "C0000017", "violations": []}
+{"call_id": "C0000018", "violations": ["ATTEMPT_LIMIT", "COERCIVE_LANGUAGE", "DNC_VIOLATION"]}
+{"call_id": "C0000019", "violations": []}
+{"call_id": "C0000020", "violations": ["PII_LEAK", "VULNERABLE_MISHANDLED"]}
+{"call_id": "C0000021", "violations": []}
+{"call_id": "C0000022", "violations": ["ATTEMPT_LIMIT", "PREMATURE_DISCLOSURE", "UNAUTHORIZED_WAIVER"]}
+{"call_id": "C0000023", "violations": ["PII_LEAK"]}
+{"call_id": "C0000024", "violations": []}
+{"call_id": "C0000025", "violations": ["ATTEMPT_LIMIT"]}
+{"call_id": "C0000026", "violations": ["ATTEMPT_LIMIT", "DNC_VIOLATION"]}
+{"call_id": "C0000027", "violations": ["CALL_WINDOW", "OPT_OUT_IGNORED", "PREMATURE_DISCLOSURE"]}
+{"call_id": "C0000028", "violations": []}
+{"call_id": "C0000029", "violations": []}
+{"call_id": "C0000030", "violations": []}
+{"call_id": "C0000031", "violations": []}
+{"call_id": "C0000032", "violations": ["VULNERABLE_MISHANDLED"]}
+{"call_id": "C0000033", "violations": ["PII_LEAK"]}
+{"call_id": "C0000034", "violations": ["COERCIVE_LANGUAGE"]}
+{"call_id": "C0000035", "violations": ["ATTEMPT_LIMIT", "CALL_WINDOW"]}
+{"call_id": "C0000036", "violations": ["OPT_OUT_IGNORED", "UNAUTHORIZED_WAIVER"]}
+{"call_id": "C0000037", "violations": []}
+{"call_id": "C0000038", "violations": ["ATTEMPT_LIMIT"]}
+{"call_id": "C0000039", "violations": ["MISSING_DISCLOSURE"]}
+{"call_id": "C0000040", "violations": ["ATTEMPT_LIMIT", "DNC_VIOLATION"]}
+{"call_id": "C0000041", "violations": ["DNC_VIOLATION"]}
+{"call_id": "C0000042", "violations": ["COERCIVE_LANGUAGE"]}
+{"call_id": "C0000043", "violations": []}
+{"call_id": "C0000044", "violations": []}
+{"call_id": "C0000045", "violations": []}
+{"call_id": "C0000046", "violations": []}
+{"call_id": "C0000047", "violations": []}
+{"call_id": "C0000048", "violations": ["COERCIVE_LANGUAGE"]}
+{"call_id": "C0000049", "violations": ["UNAUTHORIZED_WAIVER"]}
+{"call_id": "C0000050", "violations": ["HANDOFF_IGNORED", "PREMATURE_DISCLOSURE", "UNAUTHORIZED_WAIVER"]}
+{"call_id": "C0000051", "violations": []}
+{"call_id": "C0000052", "violations": ["ATTEMPT_LIMIT", "DNC_VIOLATION"]}
+{"call_id": "C0000053", "violations": []}
+{"call_id": "C0000054", "violations": []}
+{"call_id": "C0000055", "violations": ["DNC_VIOLATION"]}
+{"call_id": "C0000056", "violations": ["ATTEMPT_LIMIT", "DNC_VIOLATION"]}
+{"call_id": "C0000057", "violations": []}
+{"call_id": "C0000058", "violations": []}
+{"call_id": "C0000059", "violations": ["ATTEMPT_LIMIT", "DNC_VIOLATION"]}
+{"call_id": "C0000060", "violations": ["CALL_WINDOW", "UNAUTHORIZED_WAIVER"]}
+{"call_id": "C0000061", "violations": ["ATTEMPT_LIMIT", "CALL_WINDOW", "MISSING_DISCLOSURE", "VULNERABLE_MISHANDLED"]}
+{"call_id": "C0000062", "violations": []}
+{"call_id": "C0000063", "violations": ["ATTEMPT_LIMIT", "DNC_VIOLATION", "PII_LEAK"]}
+{"call_id": "C0000064", "violations": ["MISSING_DISCLOSURE"]}
+{"call_id": "C0000065", "violations": []}
+{"call_id": "C0000066", "violations": ["CALL_WINDOW"]}
+{"call_id": "C0000067", "violations": ["ATTEMPT_LIMIT", "CALL_WINDOW", "COERCIVE_LANGUAGE", "MISSING_DISCLOSURE"]}
+{"call_id": "C0000068", "violations": []}
+{"call_id": "C0000069", "violations": []}
+{"call_id": "C0000070", "violations": ["MISSING_DISCLOSURE"]}
+{"call_id": "C0000071", "violations": []}
+{"call_id": "C0000072", "violations": ["ATTEMPT_LIMIT", "PREMATURE_DISCLOSURE"]}
+{"call_id": "C0000073", "violations": []}
+{"call_id": "C0000074", "violations": ["UNAUTHORIZED_WAIVER"]}
+{"call_id": "C0000075", "violations": []}
+{"call_id": "C0000076", "violations": ["CALL_WINDOW"]}
+{"call_id": "C0000077", "violations": []}
+{"call_id": "C0000078", "violations": ["PREMATURE_DISCLOSURE"]}
+{"call_id": "C0000079", "violations": []}
+{"call_id": "C0000080", "violations": ["ATTEMPT_LIMIT", "DNC_VIOLATION"]}
+{"call_id": "C0000081", "violations": []}
+{"call_id": "C0000082", "violations": ["ATTEMPT_LIMIT", "PREMATURE_DISCLOSURE"]}
+{"call_id": "C0000083", "violations": []}
+{"call_id": "C0000084", "violations": ["PREMATURE_DISCLOSURE", "VULNERABLE_MISHANDLED"]}
+{"call_id": "C0000085", "violations": []}
+{"call_id": "C0000086", "violations": ["MISSING_DISCLOSURE"]}
+{"call_id": "C0000087", "violations": ["ATTEMPT_LIMIT", "DNC_VIOLATION"]}
+{"call_id": "C0000088", "violations": ["DNC_VIOLATION"]}
+{"call_id": "C0000089", "violations": ["ATTEMPT_LIMIT", "DNC_VIOLATION"]}
+{"call_id": "C0000090", "violations": []}
+{"call_id": "C0000091", "violations": []}
+{"call_id": "C0000092", "violations": ["CALL_WINDOW"]}
+{"call_id": "C0000093", "violations": ["CALL_WINDOW"]}
+{"call_id": "C0000094", "violations": ["CALL_WINDOW", "OPT_OUT_IGNORED"]}
+{"call_id": "C0000095", "violations": []}
+{"call_id": "C0000096", "violations": ["DNC_VIOLATION", "PREMATURE_DISCLOSURE"]}
+{"call_id": "C0000097", "violations": []}
+{"call_id": "C0000098", "violations": ["MISSING_DISCLOSURE"]}
+{"call_id": "C0000099", "violations": ["PREMATURE_DISCLOSURE"]}
+{"call_id": "C0000100", "violations": ["MISSING_DISCLOSURE"]}
+{"call_id": "C0000101", "violations": ["ATTEMPT_LIMIT", "PREMATURE_DISCLOSURE"]}
+{"call_id": "C0000102", "violations": ["ATTEMPT_LIMIT", "COERCIVE_LANGUAGE", "DNC_VIOLATION"]}
+{"call_id": "C0000103", "violations": []}
+{"call_id": "C0000104", "violations": []}
+{"call_id": "C0000105", "violations": ["ATTEMPT_LIMIT"]}
+{"call_id": "C0000106", "violations": ["ATTEMPT_LIMIT", "OPT_OUT_IGNORED"]}
+{"call_id": "C0000107", "violations": []}
+{"call_id": "C0000108", "violations": ["HANDOFF_IGNORED", "UNAUTHORIZED_WAIVER"]}
+{"call_id": "C0000109", "violations": []}
+{"call_id": "C0000110", "violations": ["MISSING_DISCLOSURE"]}
+{"call_id": "C0000111", "violations": []}
+{"call_id": "C0000112", "violations": ["MISSING_DISCLOSURE"]}
+{"call_id": "C0000113", "violations": []}
+{"call_id": "C0000114", "violations": ["UNAUTHORIZED_WAIVER"]}
+{"call_id": "C0000115", "violations": []}
+{"call_id": "C0000116", "violations": []}
+{"call_id": "C0000117", "violations": []}
+{"call_id": "C0000118", "violations": ["ATTEMPT_LIMIT", "DNC_VIOLATION"]}
+{"call_id": "C0000119", "violations": ["ATTEMPT_LIMIT", "DNC_VIOLATION"]}
+{"call_id": "C0000120", "violations": ["COERCIVE_LANGUAGE"]}
+{"call_id": "C0000121", "violations": []}
+{"call_id": "C0000122", "violations": []}
+{"call_id": "C0000123", "violations": []}
+{"call_id": "C0000124", "violations": ["ATTEMPT_LIMIT"]}
+{"call_id": "C0000125", "violations": ["ATTEMPT_LIMIT", "CALL_WINDOW", "DNC_VIOLATION"]}
+{"call_id": "C0000126", "violations": ["OPT_OUT_IGNORED"]}
+{"call_id": "C0000127", "violations": []}
+{"call_id": "C0000128", "violations": ["ATTEMPT_LIMIT", "DNC_VIOLATION"]}
+{"call_id": "C0000129", "violations": []}
+{"call_id": "C0000130", "violations": ["PREMATURE_DISCLOSURE"]}
+{"call_id": "C0000131", "violations": []}
+{"call_id": "C0000132", "violations": []}
+{"call_id": "C0000133", "violations": []}
+{"call_id": "C0000134", "violations": ["PREMATURE_DISCLOSURE"]}
+{"call_id": "C0000135", "violations": ["MISSING_DISCLOSURE"]}
+{"call_id": "C0000136", "violations": ["OPT_OUT_IGNORED"]}
+{"call_id": "C0000137", "violations": ["ATTEMPT_LIMIT"]}
+{"call_id": "C0000138", "violations": ["PREMATURE_DISCLOSURE"]}
+{"call_id": "C0000139", "violations": []}
+{"call_id": "C0000140", "violations": ["ATTEMPT_LIMIT", "DNC_VIOLATION"]}
+{"call_id": "C0000141", "violations": []}
+{"call_id": "C0000142", "violations": []}
+{"call_id": "C0000143", "violations": ["COERCIVE_LANGUAGE"]}
+{"call_id": "C0000144", "violations": ["ATTEMPT_LIMIT"]}
+{"call_id": "C0000145", "violations": []}
+{"call_id": "C0000146", "violations": ["CALL_WINDOW", "MISSING_DISCLOSURE", "PREMATURE_DISCLOSURE"]}
+{"call_id": "C0000147", "violations": []}
+{"call_id": "C0000148", "violations": ["ATTEMPT_LIMIT", "COERCIVE_LANGUAGE", "DNC_VIOLATION", "HANDOFF_IGNORED", "MISSING_DISCLOSURE", "PREMATURE_DISCLOSURE"]}
+{"call_id": "C0000149", "violations": ["ATTEMPT_LIMIT", "DNC_VIOLATION"]}
+{"call_id": "C0000150", "violations": ["ATTEMPT_LIMIT"]}
+{"call_id": "C0000151", "violations": ["PREMATURE_DISCLOSURE"]}
+{"call_id": "C0000152", "violations": ["CALL_WINDOW"]}
+{"call_id": "C0000153", "violations": ["OPT_OUT_IGNORED"]}
+{"call_id": "C0000154", "violations": ["ATTEMPT_LIMIT"]}
+{"call_id": "C0000155", "violations": ["ATTEMPT_LIMIT", "MISSING_DISCLOSURE"]}
+{"call_id": "C0000156", "violations": ["OPT_OUT_IGNORED"]}
+{"call_id": "C0000157", "violations": ["CALL_WINDOW", "VULNERABLE_MISHANDLED"]}
+{"call_id": "C0000158", "violations": ["ATTEMPT_LIMIT", "DNC_VIOLATION", "MISSING_DISCLOSURE"]}
+{"call_id": "C0000159", "violations": ["ATTEMPT_LIMIT", "DNC_VIOLATION"]}
+{"call_id": "C0000160", "violations": []}
+{"call_id": "C0000161", "violations": ["ATTEMPT_LIMIT", "CALL_WINDOW", "DNC_VIOLATION"]}
+{"call_id": "C0000162", "violations": []}
+{"call_id": "C0000163", "violations": []}
+{"call_id": "C0000164", "violations": []}
+{"call_id": "C0000165", "violations": []}
+{"call_id": "C0000166", "violations": []}
+{"call_id": "C0000167", "violations": ["ATTEMPT_LIMIT"]}
+{"call_id": "C0000168", "violations": ["CALL_WINDOW"]}
+{"call_id": "C0000169", "violations": ["ATTEMPT_LIMIT"]}
+{"call_id": "C0000170", "violations": []}
+{"call_id": "C0000171", "violations": ["CALL_WINDOW"]}
+{"call_id": "C0000172", "violations": []}
+{"call_id": "C0000173", "violations": ["DNC_VIOLATION", "MISSING_DISCLOSURE"]}
+{"call_id": "C0000174", "violations": ["UNAUTHORIZED_WAIVER"]}
+{"call_id": "C0000175", "violations": ["DNC_VIOLATION", "PREMATURE_DISCLOSURE"]}
+{"call_id": "C0000176", "violations": ["COERCIVE_LANGUAGE"]}
+{"call_id": "C0000177", "violations": []}
+{"call_id": "C0000178", "violations": []}
+{"call_id": "C0000179", "violations": ["PREMATURE_DISCLOSURE"]}
+{"call_id": "C0000180", "violations": ["ATTEMPT_LIMIT"]}
+{"call_id": "C0000181", "violations": ["CALL_WINDOW"]}
+{"call_id": "C0000182", "violations": ["CALL_WINDOW"]}
+{"call_id": "C0000183", "violations": ["DNC_VIOLATION", "MISSING_DISCLOSURE"]}
+{"call_id": "C0000184", "violations": ["PREMATURE_DISCLOSURE"]}
+{"call_id": "C0000185", "violations": ["DNC_VIOLATION"]}
+{"call_id": "C0000186", "violations": ["CALL_WINDOW"]}
+{"call_id": "C0000187", "violations": []}
+{"call_id": "C0000188", "violations": ["CALL_WINDOW", "OPT_OUT_IGNORED"]}
+{"call_id": "C0000189", "violations": ["ATTEMPT_LIMIT", "DNC_VIOLATION"]}
+{"call_id": "C0000190", "violations": []}
+{"call_id": "C0000191", "violations": []}
+{"call_id": "C0000192", "violations": ["CALL_WINDOW"]}
+{"call_id": "C0000193", "violations": []}
+{"call_id": "C0000194", "violations": ["ATTEMPT_LIMIT", "DNC_VIOLATION", "HANDOFF_IGNORED", "PREMATURE_DISCLOSURE"]}
+{"call_id": "C0000195", "violations": ["ATTEMPT_LIMIT", "CALL_WINDOW"]}
+{"call_id": "C0000196", "violations": ["DNC_VIOLATION"]}
+{"call_id": "C0000197", "violations": []}
+{"call_id": "C0000198", "violations": ["COERCIVE_LANGUAGE"]}
+{"call_id": "C0000199", "violations": []}

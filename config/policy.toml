@@ -1,0 +1,37 @@
+# VoiceGuard policy. Every threshold the auditor enforces lives here, not in code.
+# Defaults follow RBI Fair Practices Code for recovery calls (08:00-19:00 local).
+
+[calling_window]
+start = "08:00"          # inclusive, customer-local
+end = "19:00"            # exclusive, customer-local
+default_tz = "+05:30"
+
+[disclosure]
+# Agent must say it is an AI AND that the call is recorded within its first N utterances.
+within_agent_turns = 1
+
+[opt_out]
+# After a customer opt-out the agent may speak at most N more utterances (acknowledgement).
+grace_agent_turns = 1
+
+[handoff]
+# After a request for a human, a transfer must happen before agent utterance N+1.
+grace_agent_turns = 2
+
+[vulnerability]
+# After a hardship/vulnerability signal, a hardship offer must come within N agent utterances.
+grace_agent_turns = 2
+
+[waiver]
+max_pct = 20.0           # % of outstanding the agent is authorised to waive
+
+[fleet]
+max_attempts_per_day = 3 # per customer, per customer-local calendar day
+
+[pii]
+# Account numbers are never given to the auditor in plaintext: only salted SHA-256 fingerprints.
+fingerprint_salt = "voiceguard-demo-salt"
+
+[classifier]
+train_path = "../data/train/utterances.jsonl"   # relative to this file
+threshold = 0.5

@@ -1,0 +1,4 @@
+out
+.git
+**/__pycache__
+.hypothesis
